@@ -1,89 +1,131 @@
 {
-  "actualizado": "2026-10-27",
+  "actualizado": "2026-11-03",
   "precios": {
     "iphone-18-pro": {
-      "usd": 1415,
-      "lista": "iPhone 18 Pro 256GB",
-      "opciones": 8,
-      "fecha": "2026-10-27"
+      "usd": 1365,
+      "lista": "iPhone 18 Pro 256 (eSIM)",
+      "opciones": 10,
+      "fecha": "2026-11-03"
     },
     "iphone-17-pro": {
-      "usd": 1240,
-      "lista": "iPhone 17 Pro 256GB",
+      "usd": 1250,
+      "lista": "iPhone 17 Pro 256",
       "opciones": 3,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
     },
     "iphone-air": {
-      "usd": 1100,
-      "lista": "iPhone 17 Air 256GB",
+      "usd": 1090,
+      "lista": "iPhone 17 Air 256",
       "opciones": 1,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
     },
     "iphone-17": {
-      "usd": 975,
-      "lista": "iPhone 17 256GB",
-      "opciones": 1,
-      "fecha": "2026-10-27"
+      "usd": 980,
+      "lista": "iPhone 17 256",
+      "opciones": 2,
+      "fecha": "2026-11-03"
     },
     "iphone-17e": {
       "usd": 740,
-      "lista": "iPhone 17e 256GB",
+      "lista": "iPhone 17e 256",
       "opciones": 2,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
+    },
+    "macbook-pro": {
+      "usd": 2140,
+      "lista": "MacBook Pro M5 14 16/1TB",
+      "opciones": 14,
+      "fecha": "2026-11-03"
+    },
+    "macbook-air": {
+      "usd": 1345,
+      "lista": "MacBook Air M5 13 16/512",
+      "opciones": 6,
+      "fecha": "2026-11-03"
+    },
+    "macbook-neo": {
+      "usd": 825,
+      "lista": "MacBook Neo 13 8/256",
+      "opciones": 2,
+      "fecha": "2026-11-03"
     },
     "mac-mini": {
       "usd": 925,
-      "lista": "Mac mini M4 16/256GB",
+      "lista": "Mac Mini M4 16/256",
       "opciones": 7,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
+    },
+    "ipad-pro": {
+      "usd": 1130,
+      "lista": "iPad Pro M4 13 WiFi 256",
+      "opciones": 13,
+      "fecha": "2026-11-03"
+    },
+    "ipad-air": {
+      "usd": 745,
+      "lista": "iPad Air M3 13 WiFi 128",
+      "opciones": 8,
+      "fecha": "2026-11-03"
+    },
+    "ipad": {
+      "usd": 500,
+      "lista": "iPad A16 11 WiFi 128",
+      "opciones": 5,
+      "fecha": "2026-11-03"
+    },
+    "ipad-mini": {
+      "usd": 640,
+      "lista": "iPad Mini 7 8.3 WiFi 128",
+      "opciones": 2,
+      "fecha": "2026-11-03"
     },
     "watch-ultra": {
-      "usd": 680,
-      "lista": "Apple Watch Ultra 2 49mm",
-      "opciones": 5,
-      "fecha": "2026-10-27"
+      "usd": 705,
+      "lista": "Apple Watch Ultra 3 49",
+      "opciones": 4,
+      "fecha": "2026-11-03"
     },
     "watch-series": {
-      "usd": 415,
-      "lista": "Apple Watch Series 11 46mm",
-      "opciones": 3,
-      "fecha": "2026-10-27"
+      "usd": 405,
+      "lista": "Apple Watch Series 11 42",
+      "opciones": 4,
+      "fecha": "2026-11-03"
     },
     "watch-se": {
-      "usd": 300,
-      "lista": "Apple Watch SE 3 40mm",
+      "usd": 290,
+      "lista": "Apple Watch SE 3 40",
       "opciones": 3,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
     },
     "airtag": {
       "usd": 55,
-      "lista": "AirTag x1 (generación a confirmar)",
+      "lista": "AirTag x1 (generación sin especificar)",
       "opciones": 2,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
     },
     "apple-pencil": {
-      "usd": 110,
+      "usd": 100,
       "lista": "Apple Pencil USB-C",
       "opciones": 2,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
     },
     "airpods-max": {
       "usd": 505,
       "lista": "AirPods Max USB-C",
       "opciones": 2,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
     },
     "airpods": {
-      "usd": 150,
+      "usd": 145,
       "lista": "AirPods 4",
       "opciones": 4,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
     },
     "airpods-pro": {
-      "usd": 255,
+      "usd": 240,
       "lista": "AirPods Pro 3",
       "opciones": 1,
-      "fecha": "2026-10-27"
+      "fecha": "2026-11-03"
     }
   }
 }
