@@ -1,35 +1,35 @@
 {
-  "actualizado": "2026-11-03",
+  "actualizado": "2026-11-16",
   "precios": {
     "iphone-18-pro": {
-      "usd": 1365,
-      "lista": "iPhone 18 Pro 256 (eSIM)",
-      "opciones": 10,
-      "fecha": "2026-11-03"
+      "usd": 1330,
+      "lista": "iPhone 18 Pro 256GB",
+      "opciones": 7,
+      "fecha": "2026-11-16"
     },
     "iphone-17-pro": {
       "usd": 1250,
-      "lista": "iPhone 17 Pro 256",
+      "lista": "iPhone 17 Pro 256GB",
       "opciones": 3,
-      "fecha": "2026-11-03"
+      "fecha": "2026-11-16"
     },
     "iphone-air": {
-      "usd": 1090,
-      "lista": "iPhone 17 Air 256",
+      "usd": 1020,
+      "lista": "iPhone 17 Air 256GB",
       "opciones": 1,
-      "fecha": "2026-11-03"
+      "fecha": "2026-11-16"
     },
     "iphone-17": {
-      "usd": 980,
-      "lista": "iPhone 17 256",
-      "opciones": 2,
-      "fecha": "2026-11-03"
+      "usd": 950,
+      "lista": "iPhone 17 256GB",
+      "opciones": 1,
+      "fecha": "2026-11-16"
     },
     "iphone-17e": {
-      "usd": 740,
-      "lista": "iPhone 17e 256",
-      "opciones": 2,
-      "fecha": "2026-11-03"
+      "usd": 775,
+      "lista": "iPhone 17e 256GB",
+      "opciones": 1,
+      "fecha": "2026-11-16"
     },
     "macbook-pro": {
       "usd": 2140,
