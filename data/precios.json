@@ -1,131 +1,131 @@
 {
-  "actualizado": "2026-11-16",
+  "actualizado": "2026-12-29",
   "precios": {
     "iphone-18-pro": {
-      "usd": 1330,
+      "usd": 1380,
       "lista": "iPhone 18 Pro 256GB",
       "opciones": 7,
-      "fecha": "2026-11-16"
+      "fecha": "2026-12-29"
     },
     "iphone-17-pro": {
       "usd": 1250,
       "lista": "iPhone 17 Pro 256GB",
       "opciones": 3,
-      "fecha": "2026-11-16"
+      "fecha": "2026-12-29"
     },
     "iphone-air": {
-      "usd": 1020,
+      "usd": 1090,
       "lista": "iPhone 17 Air 256GB",
-      "opciones": 1,
-      "fecha": "2026-11-16"
+      "opciones": 3,
+      "fecha": "2026-12-29"
     },
     "iphone-17": {
-      "usd": 950,
+      "usd": 985,
       "lista": "iPhone 17 256GB",
-      "opciones": 1,
-      "fecha": "2026-11-16"
+      "opciones": 2,
+      "fecha": "2026-12-29"
     },
     "iphone-17e": {
-      "usd": 775,
+      "usd": 855,
       "lista": "iPhone 17e 256GB",
-      "opciones": 1,
-      "fecha": "2026-11-16"
+      "opciones": 2,
+      "fecha": "2026-12-29"
     },
     "macbook-pro": {
-      "usd": 2140,
-      "lista": "MacBook Pro M5 14 16/1TB",
-      "opciones": 14,
-      "fecha": "2026-11-03"
+      "usd": 1990,
+      "lista": "MacBook Pro 14\" M5 16GB 1TB",
+      "opciones": 15,
+      "fecha": "2026-12-29"
     },
     "macbook-air": {
-      "usd": 1345,
-      "lista": "MacBook Air M5 13 16/512",
-      "opciones": 6,
-      "fecha": "2026-11-03"
+      "usd": 1260,
+      "lista": "MacBook Air 13\" M5 16GB 512GB",
+      "opciones": 7,
+      "fecha": "2026-12-29"
     },
     "macbook-neo": {
-      "usd": 825,
-      "lista": "MacBook Neo 13 8/256",
-      "opciones": 2,
-      "fecha": "2026-11-03"
+      "usd": 820,
+      "lista": "MacBook Neo 13\" 8GB 256GB",
+      "opciones": 4,
+      "fecha": "2026-12-29"
     },
     "mac-mini": {
-      "usd": 925,
-      "lista": "Mac Mini M4 16/256",
-      "opciones": 7,
-      "fecha": "2026-11-03"
+      "usd": 970,
+      "lista": "Mac Mini M6 16GB 256GB",
+      "opciones": 9,
+      "fecha": "2026-12-29"
     },
     "ipad-pro": {
-      "usd": 1130,
-      "lista": "iPad Pro M4 13 WiFi 256",
-      "opciones": 13,
-      "fecha": "2026-11-03"
+      "usd": 1310,
+      "lista": "iPad Pro 11\" M5 256GB Wi-Fi",
+      "opciones": 7,
+      "fecha": "2026-12-29"
     },
     "ipad-air": {
-      "usd": 745,
-      "lista": "iPad Air M3 13 WiFi 128",
-      "opciones": 8,
-      "fecha": "2026-11-03"
+      "usd": 770,
+      "lista": "iPad Air 11\" M4 128GB Wi-Fi",
+      "opciones": 5,
+      "fecha": "2026-12-29"
     },
     "ipad": {
-      "usd": 500,
-      "lista": "iPad A16 11 WiFi 128",
-      "opciones": 5,
-      "fecha": "2026-11-03"
+      "usd": 520,
+      "lista": "iPad A16 11\" 128GB Wi-Fi",
+      "opciones": 2,
+      "fecha": "2026-12-29"
     },
     "ipad-mini": {
-      "usd": 640,
-      "lista": "iPad Mini 7 8.3 WiFi 128",
-      "opciones": 2,
-      "fecha": "2026-11-03"
+      "usd": 710,
+      "lista": "iPad Mini 7 128GB Wi-Fi",
+      "opciones": 4,
+      "fecha": "2026-12-29"
     },
     "watch-ultra": {
-      "usd": 705,
-      "lista": "Apple Watch Ultra 3 49",
-      "opciones": 4,
-      "fecha": "2026-11-03"
+      "usd": 680,
+      "lista": "Apple Watch Ultra 2 49mm",
+      "opciones": 5,
+      "fecha": "2026-12-29"
     },
     "watch-series": {
       "usd": 405,
-      "lista": "Apple Watch Series 11 42",
-      "opciones": 4,
-      "fecha": "2026-11-03"
+      "lista": "Apple Watch Series 11 46mm GPS",
+      "opciones": 3,
+      "fecha": "2026-12-29"
     },
     "watch-se": {
-      "usd": 290,
-      "lista": "Apple Watch SE 3 40",
-      "opciones": 3,
-      "fecha": "2026-11-03"
+      "usd": 300,
+      "lista": "Apple Watch SE 3 40mm GPS",
+      "opciones": 2,
+      "fecha": "2026-12-29"
     },
     "airtag": {
       "usd": 55,
-      "lista": "AirTag x1 (generación sin especificar)",
-      "opciones": 2,
-      "fecha": "2026-11-03"
+      "lista": "AirTag x1",
+      "opciones": 1,
+      "fecha": "2026-12-29"
     },
     "apple-pencil": {
-      "usd": 100,
-      "lista": "Apple Pencil USB-C",
+      "usd": 110,
+      "lista": "Apple Pencil (USB-C)",
       "opciones": 2,
-      "fecha": "2026-11-03"
+      "fecha": "2026-12-29"
     },
     "airpods-max": {
-      "usd": 505,
-      "lista": "AirPods Max USB-C",
+      "usd": 465,
+      "lista": "AirPods Max (1ra gen)",
       "opciones": 2,
-      "fecha": "2026-11-03"
+      "fecha": "2026-12-29"
     },
     "airpods": {
-      "usd": 145,
+      "usd": 155,
       "lista": "AirPods 4",
       "opciones": 4,
-      "fecha": "2026-11-03"
+      "fecha": "2026-12-29"
     },
     "airpods-pro": {
-      "usd": 240,
+      "usd": 255,
       "lista": "AirPods Pro 3",
       "opciones": 1,
-      "fecha": "2026-11-03"
+      "fecha": "2026-12-29"
     }
   }
 }
